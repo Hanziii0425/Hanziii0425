@@ -1,26 +1,33 @@
 # Hi, I’m Hanziii 👋
 
-I’m an undergraduate developer building practical software and interactive web experiences.
+I’m an undergraduate developer building practical web applications, database-backed tools, and interactive experiences.
 
-## Current university project
+## Currently working on
 
-### [AI Projects and Services Freelancing Platform](https://github.com/sithumij/AI-Freelancing-Platform)
-Group coursework project. My assigned area is **Member 2: authentication and profile management**.
+### [SkillBridge AI — Freelancing Platform](https://github.com/sithumij/AI-Freelancing-Platform)
 
-## Previous project
+A group coursework project. My assigned contribution is **Member 2: authentication and profile management**.
+
+## Selected projects
 
 ### Wellampitiya Rest — Booking Management System
-A booking management system project for Wellampitiya Rest.
 
-## More projects
+A desktop system for guest bookings, room availability, payments, expenses, and reports.
 
-### [Mini-Space-Museum](https://github.com/Hanziii0425/Mini-Space-Museum)
-An interactive AR mini space museum built with A-Frame and AR.js, featuring 3D space objects and marker-based interactions.
+**Built with:** Python · Tkinter · SQLite
 
-## Technologies used in my projects
+### [Mini Space Museum](https://github.com/Hanziii0425/Mini-Space-Museum)
 
-HTML · JavaScript · A-Frame · AR.js · PHP · MySQL
+An interactive AR mini museum with 3D space objects and marker-based interactions.
+
+**Built with:** A-Frame · AR.js · HTML · JavaScript
+
+## Technologies
+
+**Web:** PHP · MySQL · HTML · JavaScript  
+**Desktop:** Python · Tkinter · SQLite  
+**Interactive / AR:** A-Frame · AR.js
 
 ---
 
-[GitHub repositories](https://github.com/Hanziii0425?tab=repositories) · [Contact me on GitHub](https://github.com/Hanziii0425)
+[Browse my repositories](https://github.com/Hanziii0425?tab=repositories)
