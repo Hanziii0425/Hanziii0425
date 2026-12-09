@@ -1,4 +1,4 @@
-# Hi, I’m Hanziii 👋
+# HI ! I'm Hansika Jayamini 
 
 I’m an undergraduate developer building practical web applications, database-backed tools, and interactive experiences.
 
