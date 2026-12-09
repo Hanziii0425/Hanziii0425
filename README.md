@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I’m Hanziii 👋
 
-<!--
-**Hanziii0425/Hanziii0425** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an undergraduate developer building practical software and interactive web experiences.
 
-Here are some ideas to get you started:
+## Current university project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [AI Projects and Services Freelancing Platform](https://github.com/sithumij/AI-Freelancing-Platform)
+Group coursework project. My assigned area is **Member 2: authentication and profile management**.
+
+## Previous project
+
+### Wellampitiya Rest — Booking Management System
+A booking management system project for Wellampitiya Rest.
+
+## More projects
+
+### [Mini-Space-Museum](https://github.com/Hanziii0425/Mini-Space-Museum)
+An interactive AR mini space museum built with A-Frame and AR.js, featuring 3D space objects and marker-based interactions.
+
+## Technologies used in my projects
+
+HTML · JavaScript · A-Frame · AR.js · PHP · MySQL
+
+---
+
+[GitHub repositories](https://github.com/Hanziii0425?tab=repositories) · [Contact me on GitHub](https://github.com/Hanziii0425)
