@@ -1,33 +1,51 @@
-# HI ! I'm Hansika Jayamini 
+# Hey, I'm Hanzi 👋
 
-I’m an undergraduate developer building practical web applications, database-backed tools, and interactive experiences.
+Computer Science undergraduate interested in building useful software, exploring emerging technologies, and solving real-world problems through code.
 
-## Currently working on
+I enjoy working on practical applications—from desktop management tools to interactive web experiences—and I'm currently strengthening my skills in software development, databases, and AI.
 
-### [SkillBridge AI — Freelancing Platform](https://github.com/sithumij/AI-Freelancing-Platform)
+## 🚀 Featured Projects
 
-A group coursework project. My assigned contribution is **Member 2: authentication and profile management**.
+### 🏡 Wellampitiya Rest — Booking Management System
+A Python desktop application designed to help manage guest-house operations, including room bookings, customer details, additional charges, and monthly financial reports.
 
-## Selected projects
+- **Tech:** Python · Tkinter · SQLite
+- **Focus:** Desktop application development, database management, and business workflows
+- **Status:** In development
 
-### Wellampitiya Rest — Booking Management System
+### 🌌 Mini Space Museum
+A browser-based augmented reality experience that presents 3D space objects through marker-based interactions.
 
-A desktop system for guest bookings, room availability, payments, expenses, and reports.
+- **Tech:** A-Frame · AR.js · HTML · JavaScript
+- **Focus:** WebAR and interactive 3D experiences
 
-**Built with:** Python · Tkinter · SQLite
+### 💻 SkillBridge AI — Freelancing Platform
+A collaborative university coursework project focused on connecting clients and freelancers through an online platform.
 
-### [Mini Space Museum](https://github.com/Hanziii0425/Mini-Space-Museum)
+- **Tech:** PHP · MySQL · HTML · CSS · JavaScript
+- **Focus:** Full-stack development and collaborative software engineering
 
-An interactive AR mini museum with 3D space objects and marker-based interactions.
+## 🧰 Technologies & Tools
 
-**Built with:** A-Frame · AR.js · HTML · JavaScript
+**Programming:** Python · PHP · JavaScript · SQL  
+**Web:** HTML · CSS · MySQL  
+**Desktop & Database:** Tkinter · SQLite  
+**AR & 3D:** A-Frame · AR.js  
+**Tools:** Git · GitHub · VS Code
 
-## Technologies
+## 🌱 Currently Learning
 
-**Web:** PHP · MySQL · HTML · JavaScript  
-**Desktop:** Python · Tkinter · SQLite  
-**Interactive / AR:** A-Frame · AR.js
+- Improving my software development and problem-solving skills
+- Building database-driven applications
+- Exploring AI and cloud computing
+- Learning to create better, user-focused interfaces
+
+## 📌 Explore My Work
+
+Check out my repositories to see my projects, coursework, and ongoing experiments.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Hanziii0425-181717?style=for-the-badge&logo=github)](https://github.com/Hanziii0425)
 
 ---
 
-[Browse my repositories](https://github.com/Hanziii0425?tab=repositories)
+*Learning by building. Improving with every project.*
